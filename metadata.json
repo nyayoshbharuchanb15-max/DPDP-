@@ -1,0 +1,6 @@
+{
+  "name": "VidhiDPDP",
+  "description": "DPDP Act, 2023 and DPDP Rules, 2025 website compliance auditor, data flow mapper, gap assessor, and policy generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
